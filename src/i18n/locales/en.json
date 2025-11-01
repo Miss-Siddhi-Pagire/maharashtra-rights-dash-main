@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "compare": "Compare",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Our Voice, Our Rights",
+    "subtitle": "MGNREGA Performance Dashboard for Maharashtra",
+    "description": "Track and visualize MGNREGA employment scheme performance across Maharashtra districts. Access real-time data, compare districts, and monitor progress.",
+    "selectDistrict": "Select Your District",
+    "searchDistrict": "Search district...",
+    "viewDashboard": "View Dashboard",
+    "useMyLocation": "Use My Location",
+    "selectDistrictFirst": "Please select a district first"
+  },
+  "dashboard": {
+    "title": "District Dashboard",
+    "lastUpdated": "Last Updated",
+    "share": "Share",
+    "workDaysGenerated": "Work Days Generated",
+    "householdsWorked": "Households Worked",
+    "personsEmployed": "Persons Employed",
+    "wagesPaid": "Wages Paid",
+    "worksCompleted": "Works Completed",
+    "male": "Male",
+    "female": "Female",
+    "comparison": "Comparison with State Average",
+    "moreDetails": "More Details",
+    "trend": "Trend (Last 12 Months)",
+    "tooltips": {
+      "workDays": "Total number of person-days of employment generated under MGNREGA",
+      "households": "Number of unique households that participated in MGNREGA work",
+      "persons": "Total individuals employed, showing gender-wise distribution",
+      "wages": "Total wages paid to workers in Indian Rupees",
+      "works": "Number of MGNREGA projects completed successfully"
+    }
+  },
+  "compare": {
+    "title": "Compare Districts",
+    "selectFirst": "Select First District",
+    "selectSecond": "Select Second District",
+    "vsText": "vs",
+    "difference": "Difference",
+    "higher": "higher",
+    "lower": "lower"
+  },
+  "about": {
+    "title": "About MGNREGA",
+    "intro": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) is an Indian social welfare program that aims to guarantee the 'right to work' and ensure livelihood security in rural areas.",
+    "objectives": "Key Objectives",
+    "obj1": "Provide at least 100 days of guaranteed wage employment per year to every rural household",
+    "obj2": "Create durable assets and strengthen rural infrastructure",
+    "obj3": "Empower rural women through employment and participation",
+    "obj4": "Reduce rural to urban migration by providing employment opportunities",
+    "dashboard": "About This Dashboard",
+    "dashboardDesc": "This dashboard provides transparent access to MGNREGA performance data for all districts in Maharashtra, enabling citizens to monitor implementation and hold authorities accountable."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "intro": "Have questions or feedback? We'd love to hear from you.",
+    "email": "Email",
+    "emailPlaceholder": "your.email@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "How can we help?",
+    "message": "Message",
+    "messagePlaceholder": "Your message...",
+    "submit": "Send Message",
+    "success": "Thank you! We'll get back to you soon."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "noData": "No data available",
+    "language": "Language",
+    "back": "Back"
+  }
+}
